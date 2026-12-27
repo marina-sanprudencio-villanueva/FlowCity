@@ -132,6 +132,163 @@
       </div>
     </section>
 
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <p class="eyebrow">How it works</p>
+        <h2>A small example with five streets</h2>
+        <p class="section-lead">
+          Cars go from the north entrance to the city centre through two squares, A and B. Each
+          street has a capacity, the maximum number of vehicles per hour it can carry.
+        </p>
+
+        <div class="row">
+          <div class="col-3">
+            <div class="step">
+              <div class="step-number">1</div>
+              <h3>Find a route with free space</h3>
+              <p>
+                The algorithm looks for any route from the entrance to the centre where every
+                street can still take more cars.
+              </p>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="step">
+              <div class="step-number">2</div>
+              <h3>Fill it to its limit</h3>
+              <p>
+                The street with the least free space decides how many cars fit on that route. We
+                send that number and update the free space.
+              </p>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="step">
+              <div class="step-number">3</div>
+              <h3>Repeat until no route is left</h3>
+              <p>
+                When every route is blocked, the total is the maximum flow. This is the
+                Ford-Fulkerson algorithm.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3>The three routes it finds</h3>
+        <table class="pricing">
+          <tr>
+            <th>Route</th>
+            <th>Cars added per hour</th>
+            <th>Total</th>
+          </tr>
+          <tr>
+            <td>Entrance, square A, centre</td>
+            <td>600</td>
+            <td>600</td>
+          </tr>
+          <tr>
+            <td>Entrance, square B, centre</td>
+            <td>500</td>
+            <td>1,100</td>
+          </tr>
+          <tr>
+            <td>Entrance, square A, square B, centre</td>
+            <td>200</td>
+            <td>1,300</td>
+          </tr>
+        </table>
+
+        <h3>How each street ends up</h3>
+        <table class="pricing">
+          <tr>
+            <th>Street</th>
+            <th>Capacity</th>
+            <th>Flow</th>
+            <th>Free space</th>
+          </tr>
+          <tr>
+            <td>North Avenue (entrance to A)</td>
+            <td>900</td>
+            <td>800</td>
+            <td>100</td>
+          </tr>
+          <tr class="featured">
+            <td>East Road (entrance to B)</td>
+            <td>500</td>
+            <td>500</td>
+            <td>0</td>
+          </tr>
+          <tr class="featured">
+            <td>Station Street (A to centre)</td>
+            <td>600</td>
+            <td>600</td>
+            <td>0</td>
+          </tr>
+          <tr class="featured">
+            <td>Link Street (A to B)</td>
+            <td>200</td>
+            <td>200</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td>River Street (B to centre)</td>
+            <td>900</td>
+            <td>700</td>
+            <td>200</td>
+          </tr>
+        </table>
+        <p>
+          The three streets in bold are full and together they form the minimum cut. Their
+          capacities add up to 500 + 600 + 200 = 1,300, the same as the maximum flow. North Avenue
+          and River Street still have space, so widening them would not help.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="use-cases">
+      <div class="container">
+        <p class="eyebrow">Use cases</p>
+        <h2>Three questions a council asks</h2>
+        <p class="section-lead">
+          We use the same five streets, which carry 1,300 vehicles per hour before any change.
+        </p>
+
+        <div class="row">
+          <div class="col-3">
+            <div class="card">
+              <h3>Can we close a street for roadworks?</h3>
+              <p>
+                If we close Link Street, the maximum flow drops from 1,300 to 1,100. The council
+                knows the cost before the works start and can choose a quieter month.
+              </p>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="card">
+              <h3>Where does a bus lane fit?</h3>
+              <p>
+                A bus lane on River Street lowers its capacity from 900 to 700. The maximum flow
+                stays at 1,300, because that space was not being used.
+              </p>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="card">
+              <h3>Should we reverse a street?</h3>
+              <p>
+                If Link Street goes from B to A, the flow drops to 1,100, the same as closing it.
+                In this network it is better to leave it as it is.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <p class="note">
+          This network and its figures are a made-up example to explain the method.
+        </p>
+      </div>
+    </section>
+
     <section class="cta">
       <div class="container">
         <h2>See it with your own streets</h2>
