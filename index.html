@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlowCity · Less congestion on the streets you already have</title>
+  <meta name="description"
+        content="Urban mobility platform that finds traffic bottlenecks with maximum flow.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">FlowCity</a>
+      <nav class="site-nav">
+        <ul class="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="public/product.html">Product</a></li>
+          <li><a href="public/about.html">Company</a></li>
+          <li><a href="public/team.html">Team</a></li>
+          <li><a href="public/blog.html">Blog</a></li>
+          <li><a href="public/partners.html">Partners</a></li>
+          <li><a href="public/faq.html">FAQ</a></li>
+          <li><a href="public/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Max-flow applied to the city</p>
+        <h1>Less congestion on the streets you already have</h1>
+        <p class="lead">
+          FlowCity models your road network as a capacity graph and applies the Ford-Fulkerson
+          algorithm to find the maximum flow of the city and the exact point where it breaks.
+          No blind roadworks and no new hardware.
+        </p>
+        <p>
+          <a class="button" href="public/contact.html">Request a demo</a>
+          <a class="button button-secondary" href="#how-it-works">See how it works</a>
+        </p>
+        <ul class="hero-points">
+          <li>First network diagnosis in 48 hours, using your own counts</li>
+          <li>Comparable scenarios before you move a single signal</li>
+          <li>Reports ready to present at the council meeting</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container">
+        <div class="row">
+          <div class="col-4">
+            <p class="stat"><span class="stat-value">−18 %</span>
+              <span class="stat-label">waiting time at junctions in the pilot</span></p>
+          </div>
+          <div class="col-4">
+            <p class="stat"><span class="stat-value">48 h</span>
+              <span class="stat-label">to get the first diagnosis of your network</span></p>
+          </div>
+          <div class="col-4">
+            <p class="stat"><span class="stat-value">3 min</span>
+              <span class="stat-label">to simulate a one-way street or a bus lane</span></p>
+          </div>
+          <div class="col-4">
+            <p class="stat"><span class="stat-value">€0</span>
+              <span class="stat-label">in new sensors: we use the data you already have</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">The problem</p>
+        <h2>The city is not full. It is badly distributed</h2>
+        <p class="section-lead">
+          An empty lane next to a four-hundred-metre queue is not a lack of capacity. It is a
+          flow distribution problem, and it can be measured.
+        </p>
+
+        <div class="row">
+          <div class="col-3">
+            <div class="card">
+              <h3>Bottlenecks never show up in a spreadsheet</h3>
+              <p>
+                A spreadsheet adds up vehicles, but it does not tell you which link is holding
+                back the rest of the network. That answer comes from the minimum cut.
+              </p>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="card">
+              <h3>Every change is decided blind</h3>
+              <p>
+                Reversing a street or retiming signals gets tested on the road itself. When it
+                goes wrong, residents and the council pay for it.
+              </p>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="card">
+              <h3>The data exists, but it does not talk</h3>
+              <p>
+                Counts, signals, buses and roadworks live in separate systems. Without a shared
+                model you cannot compare scenarios.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="how-it-works">
+      <div class="container">
+        <p class="eyebrow">How it works</p>
+        <h2>From data to plan in four steps</h2>
+        <p class="section-lead">
+          The same algorithm that solves transport and water networks, applied to your
+          municipality and explained in plain language.
+        </p>
+
+        <div class="row">
+          <div class="col-4">
+            <div class="step">
+              <span class="step-number">1</span>
+              <h3>Connect your data</h3>
+              <p>
+                We import traffic counts, signal timings, bus lines and roadworks from CSV or
+                from your control room.
+              </p>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="step">
+              <span class="step-number">2</span>
+              <h3>Model the network</h3>
+              <p>
+                Every junction becomes a node and every link an edge with its real capacity:
+                lanes, width and permitted turns.
+              </p>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="step">
+              <span class="step-number">3</span>
+              <h3>Compute the maximum flow</h3>
+              <p>
+                Ford-Fulkerson returns the maximum flow and the minimum cut: the links that hold
+                the whole city back.
+              </p>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="step">
+              <span class="step-number">4</span>
+              <h3>Simulate and decide</h3>
+              <p>
+                Compare scenarios before touching the street and download the report with the
+                estimated impact.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">The product</p>
+        <h2>One platform, four tools</h2>
+        <p class="section-lead">Everything in the browser. Nothing to install.</p>
+
+        <div class="row">
+          <div class="col-4">
+            <div class="card">
+              <h3>Capacity map</h3>
+              <p>See the network with its current flow and the free capacity of every link.</p>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="card">
+              <h3>Bottleneck detection</h3>
+              <p>The minimum cut points to the links that cap the flow of the whole city.</p>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="card">
+              <h3>Scenario simulator</h3>
+              <p>Duplicate a lane or reverse a street and compare the results in seconds.</p>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="card">
+              <h3>Reports and transparency</h3>
+              <p>Documents for the council, residents and funding applications.</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="more">
+          <a class="button button-dark" href="public/product.html">See the full product</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <p class="eyebrow">Pilot projects</p>
+        <h2>What councils could say (fictional examples)</h2>
+
+        <div class="row">
+          <div class="col-2">
+            <div class="quote">
+              <p class="quote-text">
+                For the first time we could show the council why the queue on the main avenue
+                formed. The minimum cut report saved us two years of argument.
+              </p>
+              <p class="quote-author">
+                Mobility Department, Monteclaro City Council (2026 pilot)
+              </p>
+            </div>
+          </div>
+          <div class="col-2">
+            <div class="quote">
+              <p class="quote-text">
+                We simulated the bus lane in one afternoon. We walked into the meeting with three
+                scenarios and their numbers, not a hunch.
+              </p>
+              <p class="quote-author">
+                Head of Mobility, Ribera del Prado City Council (2026 pilot)
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <p class="partners">
+          <strong>Technology and data partners:</strong>
+          <a href="public/partners.html">Siemens</a>
+          <a href="public/partners.html">Cisco</a>
+          <a href="public/partners.html">Esri</a>
+          <a href="public/partners.html">Indra</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <h2>Shall we talk about your city?</h2>
+        <p>
+          Tell us which municipality you manage and we will show you the diagnosis in 20 minutes.
+        </p>
+        <p class="more">
+          <a class="button" href="public/contact.html">Request a demo</a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-4">
+          <p class="brand-footer">FlowCity</p>
+          <p>Urban mobility built on maximum flow. Less waiting, better decisions.</p>
+        </div>
+        <div class="col-4">
+          <h2>Product</h2>
+          <ul>
+            <li><a href="public/product.html">Features</a></li>
+            <li><a href="public/product.html#plans">Plans and pricing</a></li>
+            <li><a href="public/faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col-4">
+          <h2>Company</h2>
+          <ul>
+            <li><a href="public/about.html">About us</a></li>
+            <li><a href="public/team.html">Team</a></li>
+            <li><a href="public/blog.html">Blog</a></li>
+            <li><a href="public/partners.html">Partners</a></li>
+          </ul>
+        </div>
+        <div class="col-4">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="public/faq.html#legal">Legal notice</a></li>
+            <li><a href="public/faq.html#legal">Privacy</a></li>
+            <li><a href="public/contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">
+        2026 FlowCity. All rights reserved. Fictional company created for an academic project.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
