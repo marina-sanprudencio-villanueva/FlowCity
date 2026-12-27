@@ -48,35 +48,20 @@
           Three people look at the same junction and need a different answer from it.
         </p>
 
-        <div class="row">
-          <div class="col-3">
-            <div class="card">
-              <h3>Mobility technicians</h3>
-              <p>
-                They need to know which link limits the network, and to test a change without
-                closing a street.
-              </p>
-            </div>
-          </div>
-          <div class="col-3">
-            <div class="card">
-              <h3>Councillors</h3>
-              <p>
-                They need to compare options and defend one of them in a meeting, with figures
-                that anyone can follow.
-              </p>
-            </div>
-          </div>
-          <div class="col-3">
-            <div class="card">
-              <h3>Residents</h3>
-              <p>
-                They do not use the platform, but they receive a clear explanation of why their
-                street is going to change.
-              </p>
-            </div>
-          </div>
-        </div>
+        <ul>
+          <li>
+            <b>Mobility technicians</b> need to know which street limits the network, and to test a
+            change without closing anything.
+          </li>
+          <li>
+            <b>Councillors</b> need to compare options and defend one of them in a meeting, with
+            figures that anyone can follow.
+          </li>
+          <li>
+            <b>Residents</b> do not use the platform, but they get a clear explanation of why their
+            street is going to change.
+          </li>
+        </ul>
       </div>
     </section>
 
@@ -141,38 +126,12 @@
           street has a capacity, the maximum number of vehicles per hour it can carry.
         </p>
 
-        <div class="row">
-          <div class="col-3">
-            <div class="step">
-              <div class="step-number">1</div>
-              <h3>Find a route with free space</h3>
-              <p>
-                The algorithm looks for any route from the entrance to the centre where every
-                street can still take more cars.
-              </p>
-            </div>
-          </div>
-          <div class="col-3">
-            <div class="step">
-              <div class="step-number">2</div>
-              <h3>Fill it to its limit</h3>
-              <p>
-                The street with the least free space decides how many cars fit on that route. We
-                send that number and update the free space.
-              </p>
-            </div>
-          </div>
-          <div class="col-3">
-            <div class="step">
-              <div class="step-number">3</div>
-              <h3>Repeat until no route is left</h3>
-              <p>
-                When every route is blocked, the total is the maximum flow. This is the
-                Ford-Fulkerson algorithm.
-              </p>
-            </div>
-          </div>
-        </div>
+        <ol>
+          <li>Find a route to the centre where every street can still take more cars.</li>
+          <li>Send as many cars as the street with the least free space allows.</li>
+          <li>Repeat until no route is left. The total is the maximum flow.</li>
+        </ol>
+        <p>This method is called the Ford-Fulkerson algorithm.</p>
 
         <h3>The three routes it finds</h3>
         <table class="pricing">
@@ -253,35 +212,23 @@
           We use the same five streets, which carry 1,300 vehicles per hour before any change.
         </p>
 
-        <div class="row">
-          <div class="col-3">
-            <div class="card">
-              <h3>Can we close a street for roadworks?</h3>
-              <p>
-                If we close Link Street, the maximum flow drops from 1,300 to 1,100. The council
-                knows the cost before the works start and can choose a quieter month.
-              </p>
-            </div>
-          </div>
-          <div class="col-3">
-            <div class="card">
-              <h3>Where does a bus lane fit?</h3>
-              <p>
-                A bus lane on River Street lowers its capacity from 900 to 700. The maximum flow
-                stays at 1,300, because that space was not being used.
-              </p>
-            </div>
-          </div>
-          <div class="col-3">
-            <div class="card">
-              <h3>Should we reverse a street?</h3>
-              <p>
-                If Link Street goes from B to A, the flow drops to 1,100, the same as closing it.
-                In this network it is better to leave it as it is.
-              </p>
-            </div>
-          </div>
-        </div>
+        <h3>Can we close a street for roadworks?</h3>
+        <p>
+          If we close Link Street, the maximum flow drops from 1,300 to 1,100. The council knows the
+          cost before the works start and can choose a quieter month.
+        </p>
+
+        <h3>Where does a bus lane fit?</h3>
+        <p>
+          A bus lane on River Street lowers its capacity from 900 to 700. The maximum flow stays at
+          1,300, because that space was not being used.
+        </p>
+
+        <h3>Should we reverse a street?</h3>
+        <p>
+          If Link Street goes from B to A, the flow drops to 1,100, the same as closing it. In this
+          network it is better to leave it as it is.
+        </p>
 
         <p class="note">
           This network and its figures are a made-up example to explain the method.
