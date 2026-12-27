@@ -1,0 +1,644 @@
+/* =========================================================
+   FlowCity · global stylesheet
+   Loaded on every page with:
+   <link rel="stylesheet" href="css/styles.css">
+   1. General      2. Layout      3. Header and menu
+   4. Hero         5. Stats       6. Sections
+   7. Cards        8. Quotes      9. Closing band
+   10. Footer      11. Small screens
+   ========================================================= */
+
+/* 1. General --------------------------------------------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #33475f;
+  background-color: #ffffff;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+  color: #0b1b2b;
+  line-height: 1.2;
+}
+
+h1 { font-size: 42px; }
+h2 { font-size: 30px; }
+h3 { font-size: 18px; }
+
+p { margin-top: 0; }
+
+a { color: #0f766e; }
+
+ul { margin-top: 0; }
+
+/* 2. Layout ---------------------------------------------- */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* The row wraps the columns that float inside it */
+.row {
+  overflow: hidden;
+}
+
+.col-2 { float: left; width: 50%; padding: 0 10px; }
+.col-3 { float: left; width: 33.33%; padding: 0 10px; }
+.col-4 { float: left; width: 25%; padding: 0 10px; }
+.col-5 { float: left; width: 20%; padding: 0 10px; }
+
+/* 3. Header and menu ------------------------------------- */
+.site-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 18px 0;
+}
+
+/* The header wraps its floated brand and menu */
+.site-header .container {
+  overflow: hidden;
+}
+
+.brand {
+  float: left;
+  font-size: 22px;
+  font-weight: bold;
+  color: #0b1b2b;
+  text-decoration: none;
+}
+
+.site-nav {
+  float: right;
+}
+
+.menu {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu li {
+  float: left;
+}
+
+.menu a {
+  display: block;
+  padding: 2px 10px;
+  color: #33475f;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: #0f766e;
+  text-decoration: underline;
+}
+
+/* 4. Hero ------------------------------------------------ */
+.hero {
+  padding: 70px 0;
+  background-color: #0b1b2b;
+  color: #dbe7f3;
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-size: 46px;
+}
+
+.eyebrow {
+  margin-bottom: 10px;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #0f766e;
+}
+
+.hero .eyebrow {
+  color: #5eead4;
+}
+
+.lead {
+  font-size: 18px;
+}
+
+.hero-points {
+  margin: 25px 0 0;
+  padding-left: 20px;
+}
+
+.hero-points li {
+  margin-bottom: 6px;
+}
+
+/* Buttons */
+.button {
+  display: inline-block;
+  padding: 12px 22px;
+  margin: 0 10px 0 0;
+  background-color: #f59e0b;
+  color: #21160a;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.button:hover {
+  background-color: #fbbf24;
+}
+
+.button-secondary {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+}
+
+.button-secondary:hover {
+  background-color: #123a5a;
+}
+
+.button-dark {
+  background-color: #0f766e;
+  color: #ffffff;
+}
+
+.button-dark:hover {
+  background-color: #0b5f59;
+}
+
+/* 5. Stats band ------------------------------------------ */
+.stats {
+  padding: 30px 0;
+  background-color: #123a5a;
+  color: #ffffff;
+}
+
+.stat {
+  margin-bottom: 10px;
+}
+
+.stat-value {
+  display: block;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: #cfd8e3;
+}
+
+/* 6. Sections -------------------------------------------- */
+.section {
+  padding: 55px 0;
+}
+
+.section-alt {
+  background-color: #f5f8fb;
+}
+
+.section h2 {
+  margin-bottom: 10px;
+}
+
+.section-lead {
+  margin-bottom: 30px;
+  font-size: 17px;
+  color: #5a6b80;
+}
+
+.more {
+  margin: 20px 0 0;
+}
+
+/* 7. Cards and steps ------------------------------------- */
+.card {
+  margin-bottom: 20px;
+  padding: 18px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+}
+
+.card p {
+  margin-bottom: 0;
+  font-size: 15px;
+  color: #5a6b80;
+}
+
+.step {
+  padding-bottom: 20px;
+}
+
+.step-number {
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  margin-bottom: 10px;
+  background-color: #0f766e;
+  color: #ffffff;
+  font-weight: bold;
+  text-align: center;
+  line-height: 30px;
+}
+
+.step p {
+  font-size: 15px;
+  color: #5a6b80;
+}
+
+/* 8. Quotes and partners -------------------------------- */
+.quote {
+  margin-bottom: 20px;
+  padding: 18px;
+  background-color: #ffffff;
+  border-left: 4px solid #0f766e;
+}
+
+.quote-text {
+  font-size: 17px;
+  color: #1e3350;
+}
+
+.quote-author {
+  margin-bottom: 0;
+  font-size: 14px;
+  color: #5a6b80;
+}
+
+.partners {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.partners a {
+  margin-right: 20px;
+  color: #33475f;
+  font-weight: bold;
+}
+
+/* 9. Closing band ---------------------------------------- */
+.cta {
+  padding: 45px 0;
+  background-color: #0f766e;
+  color: #ffffff;
+}
+
+.cta h2 {
+  color: #ffffff;
+}
+
+.cta p {
+  margin-bottom: 0;
+}
+
+.cta .more {
+  margin-top: 20px;
+}
+
+/* 10. Footer --------------------------------------------- */
+.site-footer {
+  padding: 45px 0 20px;
+  background-color: #0b1b2b;
+  color: #cfd8e3;
+  font-size: 15px;
+}
+
+.brand-footer {
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.site-footer h2 {
+  margin-bottom: 10px;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.site-footer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-footer li {
+  margin-bottom: 6px;
+}
+
+.site-footer a {
+  color: #cfd8e3;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.copyright {
+  margin: 30px 0 0;
+  padding-top: 15px;
+  border-top: 1px solid #2b5580;
+  font-size: 13px;
+}
+
+/* 12. Inner pages ---------------------------------------- */
+.page-head {
+  padding: 45px 0;
+  background-color: #0b1b2b;
+  color: #dbe7f3;
+}
+
+.page-head h1 {
+  color: #ffffff;
+  font-size: 38px;
+}
+
+.page-head .lead {
+  margin-bottom: 0;
+}
+
+.note {
+  padding: 12px 15px;
+  background-color: #f5f8fb;
+  border-left: 4px solid #f59e0b;
+  font-size: 14px;
+  color: #5a6b80;
+}
+
+/* 13. Pricing table -------------------------------------- */
+.pricing {
+  width: 100%;
+  margin-bottom: 20px;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  font-size: 15px;
+}
+
+.pricing th,
+.pricing td {
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+.pricing th {
+  background-color: #0b1b2b;
+  color: #ffffff;
+}
+
+.pricing .featured {
+  background-color: #f5f8fb;
+  font-weight: bold;
+}
+
+.pricing th.featured {
+  background-color: #0f766e;
+  color: #ffffff;
+}
+
+/* 14. Team and CV ---------------------------------------- */
+.org {
+  text-align: center;
+}
+
+.org-ceo {
+  float: left;
+  width: 33.33%;
+  margin-left: 33.33%;
+  padding: 0 10px;
+}
+
+.org-box {
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+}
+
+.org-role {
+  margin-bottom: 4px;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #0f766e;
+}
+
+.org-name {
+  margin-bottom: 4px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #0b1b2b;
+}
+
+.org-task {
+  margin-bottom: 0;
+  font-size: 14px;
+  color: #5a6b80;
+}
+
+.org-arrow {
+  margin: 0 0 20px;
+  font-size: 24px;
+  color: #0f766e;
+}
+
+.member {
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  text-align: center;
+}
+
+.member img {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.member h3 {
+  margin-bottom: 4px;
+  font-size: 17px;
+}
+
+.member-role {
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #0f766e;
+}
+
+.photo {
+  display: block;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.team-profile h2 {
+  margin-top: 34px;
+}
+
+.cv {
+  width: 100%;
+  margin-bottom: 20px;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.cv th,
+.cv td {
+  padding: 10px 12px;
+  border: 1px solid #e2e8f0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.cv th {
+  width: 30%;
+  background-color: #f5f8fb;
+}
+
+.links {
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.links li {
+  margin-bottom: 6px;
+}
+
+/* 15. Blog ----------------------------------------------- */
+.post {
+  margin-bottom: 35px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.post h2 {
+  margin-bottom: 8px;
+  font-size: 24px;
+}
+
+.post-date {
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #0f766e;
+}
+
+/* 16. Partners ------------------------------------------- */
+.partner-role {
+  margin-bottom: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #0f766e;
+}
+
+/* 17. Forms ---------------------------------------------- */
+.field {
+  margin-bottom: 15px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 10px;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: #0f766e;
+}
+
+.field-check label {
+  display: inline;
+  font-weight: normal;
+}
+
+.field-check input {
+  width: auto;
+  margin-right: 8px;
+}
+
+/* 18. Error page ----------------------------------------- */
+.error-page {
+  padding: 80px 0;
+  background-color: #0b1b2b;
+  color: #dbe7f3;
+  text-align: center;
+}
+
+.error-code {
+  margin-bottom: 10px;
+  font-size: 90px;
+  font-weight: bold;
+  line-height: 1;
+  color: #5eead4;
+}
+
+.error-page h1 {
+  color: #ffffff;
+}
+
+.error-page .lead {
+  max-width: 560px;
+  margin: 0 auto 25px;
+}
+
+/* 11. Small screens -------------------------------------- */
+@media (max-width: 700px) {
+  .brand,
+  .site-nav {
+    float: none;
+  }
+
+  .menu li {
+    float: none;
+    display: inline-block;
+  }
+
+  .col-2,
+  .col-3,
+  .col-4,
+  .col-5 {
+    float: none;
+    width: 100%;
+  }
+
+  .hero {
+    padding: 40px 0;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+}
