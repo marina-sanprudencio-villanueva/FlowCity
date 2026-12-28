@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product · FlowCity</title>
+  <meta name="description"
+        content="FlowCity product for city councils: features, use cases and plans.">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../index.html">FlowCity</a>
+      <nav class="site-nav">
+        <ul class="menu">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="product.html">Product</a></li>
+          <li><a href="about.html">Company</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="partners.html">Partners</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-head">
+      <div class="container">
+        <h1>Find the streets that hold your city back</h1>
+        <p class="lead">
+          FlowCity is a web platform for city councils. It turns the traffic data you already have
+          into a model of your road network, and shows where it breaks and what to change first.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">Who it is for</p>
+        <h2>Made for the people who decide about traffic</h2>
+        <p class="section-lead">
+          Three people look at the same junction and need a different answer from it.
+        </p>
+
+        <ul>
+          <li>
+            <b>Mobility technicians</b> need to know which street limits the network, and to test a
+            change without closing anything.
+          </li>
+          <li>
+            <b>Councillors</b> need to compare options and defend one of them in a meeting, with
+            figures that anyone can follow.
+          </li>
+          <li>
+            <b>Residents</b> do not use the platform, but they get a clear explanation of why their
+            street is going to change.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="features">
+      <div class="container">
+        <p class="eyebrow">Features</p>
+        <h2>Four tools that share one model</h2>
+        <p class="section-lead">
+          You load your network once. Every tool works on that same network, so the results
+          always match.
+        </p>
+
+        <div class="row">
+          <div class="col-2">
+            <div class="card">
+              <h3>Capacity map</h3>
+              <p>
+                Shows every street with two numbers: the vehicles per hour it carries now and the
+                maximum it can carry. The difference is the space you still have.
+              </p>
+            </div>
+          </div>
+          <div class="col-2">
+            <div class="card">
+              <h3>Bottleneck detection</h3>
+              <p>
+                Finds the minimum cut, the group of streets that limits the whole network. Widening
+                any other street will not increase the maximum flow.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-2">
+            <div class="card">
+              <h3>Scenario simulator</h3>
+              <p>
+                Close a street, reverse it or add a bus lane on a copy of the network. FlowCity
+                computes the flow again and puts both results side by side.
+              </p>
+            </div>
+          </div>
+          <div class="col-2">
+            <div class="card">
+              <h3>Reports</h3>
+              <p>
+                Exports the map, the bottlenecks and the compared scenarios to a PDF written for
+                the council meeting, not for engineers.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <p class="eyebrow">How it works</p>
+        <h2>A small example with five streets</h2>
+        <p class="section-lead">
+          Cars go from the north entrance to the city centre through two squares, A and B. Each
+          street has a capacity, the maximum number of vehicles per hour it can carry.
+        </p>
+
+        <ol>
+          <li>Find a route to the centre where every street can still take more cars.</li>
+          <li>Send as many cars as the street with the least free space allows.</li>
+          <li>Repeat until no route is left. The total is the maximum flow.</li>
+        </ol>
+        <p>This method is called the Ford-Fulkerson algorithm.</p>
+
+        <h3>The three routes it finds</h3>
+        <table class="pricing">
+          <tr>
+            <th>Route</th>
+            <th>Cars added per hour</th>
+            <th>Total</th>
+          </tr>
+          <tr>
+            <td>Entrance, square A, centre</td>
+            <td>600</td>
+            <td>600</td>
+          </tr>
+          <tr>
+            <td>Entrance, square B, centre</td>
+            <td>500</td>
+            <td>1,100</td>
+          </tr>
+          <tr>
+            <td>Entrance, square A, square B, centre</td>
+            <td>200</td>
+            <td>1,300</td>
+          </tr>
+        </table>
+
+        <h3>How each street ends up</h3>
+        <table class="pricing">
+          <tr>
+            <th>Street</th>
+            <th>Capacity</th>
+            <th>Flow</th>
+            <th>Free space</th>
+          </tr>
+          <tr>
+            <td>North Avenue (entrance to A)</td>
+            <td>900</td>
+            <td>800</td>
+            <td>100</td>
+          </tr>
+          <tr class="featured">
+            <td>East Road (entrance to B)</td>
+            <td>500</td>
+            <td>500</td>
+            <td>0</td>
+          </tr>
+          <tr class="featured">
+            <td>Station Street (A to centre)</td>
+            <td>600</td>
+            <td>600</td>
+            <td>0</td>
+          </tr>
+          <tr class="featured">
+            <td>Link Street (A to B)</td>
+            <td>200</td>
+            <td>200</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td>River Street (B to centre)</td>
+            <td>900</td>
+            <td>700</td>
+            <td>200</td>
+          </tr>
+        </table>
+        <p>
+          The three streets in bold are full and together they form the minimum cut. Their
+          capacities add up to 500 + 600 + 200 = 1,300, the same as the maximum flow. North Avenue
+          and River Street still have space, so widening them would not help.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="use-cases">
+      <div class="container">
+        <p class="eyebrow">Use cases</p>
+        <h2>Three questions a council asks</h2>
+        <p class="section-lead">
+          We use the same five streets, which carry 1,300 vehicles per hour before any change.
+        </p>
+
+        <h3>Can we close a street for roadworks?</h3>
+        <p>
+          If we close Link Street, the maximum flow drops from 1,300 to 1,100. The council knows the
+          cost before the works start and can choose a quieter month.
+        </p>
+
+        <h3>Where does a bus lane fit?</h3>
+        <p>
+          A bus lane on River Street lowers its capacity from 900 to 700. The maximum flow stays at
+          1,300, because that space was not being used.
+        </p>
+
+        <h3>Should we reverse a street?</h3>
+        <p>
+          If Link Street goes from B to A, the flow drops to 1,100, the same as closing it. In this
+          network it is better to leave it as it is.
+        </p>
+
+        <p class="note">
+          This network and its figures are a made-up example to explain the method.
+        </p>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <h2>See it with your own streets</h2>
+        <p>Send us the traffic counts of one district and we will prepare the demo with them.</p>
+        <p class="more">
+          <a class="button" href="contact.html">Request a demo</a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-4">
+          <p class="brand-footer">FlowCity</p>
+          <p>Urban mobility built on maximum flow. Less waiting, better decisions.</p>
+        </div>
+        <div class="col-4">
+          <h2>Product</h2>
+          <ul>
+            <li><a href="product.html">Features</a></li>
+            <li><a href="product.html#plans">Plans and pricing</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col-4">
+          <h2>Company</h2>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="partners.html">Partners</a></li>
+          </ul>
+        </div>
+        <div class="col-4">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="faq.html#legal">Legal notice</a></li>
+            <li><a href="faq.html#legal">Privacy</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">
+        2026 FlowCity. All rights reserved. Fictional company created for an academic project.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

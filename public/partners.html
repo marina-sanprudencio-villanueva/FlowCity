@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partners · FlowCity</title>
+  <meta name="description"
+        content="Real companies related to the work of FlowCity: traffic, maps, networks and transport.">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/partners.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../index.html">FlowCity</a>
+      <nav class="site-nav">
+        <ul class="menu">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="product.html">Product</a></li>
+          <li><a href="about.html">Company</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="partners.html">Partners</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-head">
+      <div class="container">
+        <h1>Partners</h1>
+        <p class="lead">
+          FlowCity finds the streets that limit a city. These five companies cover what we need
+          before that calculation and what the council does after it.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <p class="eyebrow">One case, step by step</p>
+        <h2>A council has to close Link Street</h2>
+        <p class="section-lead">
+          The pipes under the street must be replaced and the council wants to know what will happen
+          to the traffic. It is the same network of five streets as in our
+          <a href="product.html#how-it-works">product example</a>. This is how we would solve it, and
+          where each company would help us.
+        </p>
+
+        <div class="case-nav" hidden>
+          <button type="button">1. Count</button>
+          <button type="button">2. Receive</button>
+          <button type="button">3. Model</button>
+          <button type="button">4. Calculate</button>
+          <button type="button">5. Test</button>
+          <button type="button">6. Follow</button>
+        </div>
+
+        <div class="case-step">
+          <h3>We ask for the traffic counts</h3>
+          <p><b>What we need:</b> the cars per hour that use each of the five streets.</p>
+          <p><b>Yunex Traffic helps:</b> its signal controllers read the sensors at the junctions.</p>
+          <p><b>What we get:</b> 800 cars per hour on North Avenue and 200 on Link Street.</p>
+        </div>
+
+        <div class="case-step">
+          <h3>We receive the data</h3>
+          <p><b>What we need:</b> the counts of every junction together, not one by one.</p>
+          <p><b>Cisco helps:</b> its network equipment carries them from the street to the council.</p>
+          <p><b>What we get:</b> one set of counts that we can load into FlowCity.</p>
+        </div>
+
+        <div class="case-step">
+          <h3>We build the model of the network</h3>
+          <p><b>What we need:</b> to know how the streets connect and how many lanes they have.</p>
+          <p><b>Esri helps:</b> ArcGIS stores that information on a map, street by street.</p>
+          <p><b>What we get:</b> a network where each street has a capacity. Link Street has 200.</p>
+        </div>
+
+        <div class="case-step">
+          <h3>We calculate what the closure costs</h3>
+          <p>
+            <b>What we do:</b> FlowCity removes Link Street from the model and computes the maximum
+            flow again with the Ford-Fulkerson algorithm.
+          </p>
+          <p>
+            <b>What we find:</b> it drops from 1,300 to 1,100 cars per hour. Station Street is already
+            full, so the 200 cars that used Link Street have no other way to the centre.
+          </p>
+          <p>
+            <b>What the council gets:</b> a report with the cost of the works before they start, so it
+            can choose a month with less traffic.
+          </p>
+        </div>
+
+        <div class="case-step">
+          <h3>We point to the junction that needs a closer look</h3>
+          <p><b>What we need:</b> to see how the queue behaves in square A, where our model shows the problem.</p>
+          <p><b>PTV Group helps:</b> PTV Vissim simulates that junction car by car.</p>
+          <p><b>What we get:</b> a way to test new signal timings only where our result says it matters.</p>
+        </div>
+
+        <div class="case-step">
+          <h3>We compare our result with the real street</h3>
+          <p><b>What we need:</b> to know if the traffic during the works matches our calculation.</p>
+          <p><b>Indra helps:</b> its traffic management systems let the control room watch the roads.</p>
+          <p><b>What we get:</b> new counts to correct the model and calculate again if something changes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">The companies</p>
+        <h2>Why we chose each one</h2>
+
+        <div class="partner">
+          <div class="partner-logo">
+            <img src="../assets/images/logo-yunex.png" alt="Yunex Traffic logo">
+          </div>
+          <div class="partner-text">
+            <h3>Yunex Traffic</h3>
+            <p class="partner-role">Traffic signals and sensors</p>
+            <p>
+              Yunex Traffic makes traffic signals and the controllers that run them. It used to be part of
+              Siemens. Its SCOOT system changes the signal timings according to the traffic it measures.
+            </p>
+            <p>
+              <b>On Link Street:</b>
+              it measures the traffic, and we turn those numbers into a decision.
+            </p>
+            <p>
+              <b>Without it:</b>
+              we would have to count cars by hand, and our result would be as old as the last count.
+            </p>
+            <a class="partner-link" href="https://www.yunextraffic.com/">Visit Yunex Traffic</a>
+          </div>
+        </div>
+
+        <div class="partner">
+          <div class="partner-logo">
+            <img src="../assets/images/logo-cisco.png" alt="Cisco logo">
+          </div>
+          <div class="partner-text">
+            <h3>Cisco</h3>
+            <p class="partner-role">Networks for roads and junctions</p>
+            <p>
+              Cisco makes network equipment, including models built to work outdoors next to a road. They
+              connect signals, cameras and sensors with the control room.
+            </p>
+            <p>
+              <b>On Link Street:</b>
+              it brings us the counts of all the junctions, so we work with the whole network.
+            </p>
+            <p>
+              <b>Without it:</b>
+              each junction would keep its own data and we could not see how one affects the next.
+            </p>
+            <a class="partner-link" href="https://www.cisco.com/site/us/en/solutions/industries/transportation/roadways-intersections/index.html">Visit Cisco</a>
+          </div>
+        </div>
+
+        <div class="partner">
+          <div class="partner-logo">
+            <img src="../assets/images/logo-esri.png" alt="Esri logo">
+          </div>
+          <div class="partner-text">
+            <h3>Esri</h3>
+            <p class="partner-role">Maps and geographic data</p>
+            <p>
+              Esri is the company behind ArcGIS, a system to store and analyse data on a map. It can work
+              with street networks, which is the starting point of our model.
+            </p>
+            <p>
+              <b>On Link Street:</b>
+              it tells us which streets meet in each square, and we give each one a capacity.
+            </p>
+            <p>
+              <b>Without it:</b>
+              we would have to draw the network of every city from zero before calculating anything.
+            </p>
+            <a class="partner-link" href="https://www.esri.com/">Visit Esri</a>
+          </div>
+        </div>
+
+        <div class="partner">
+          <div class="partner-logo">
+            <img src="../assets/images/logo-ptv.png" alt="PTV Group logo">
+          </div>
+          <div class="partner-text">
+            <h3>PTV Group</h3>
+            <p class="partner-role">Traffic simulation</p>
+            <p>
+              PTV makes software to plan and simulate traffic. PTV Vissim shows how each vehicle moves
+              through a junction. Our model is simpler, but it covers the whole network at once.
+            </p>
+            <p>
+              <b>On Link Street:</b>
+              we say that square A is the problem, and it shows what the queue looks like there.
+            </p>
+            <p>
+              <b>Without it:</b>
+              we would know which junction to fix, but not how the cars would move inside it.
+            </p>
+            <a class="partner-link" href="https://www.ptvgroup.com/en/products/ptv-vissim">Visit PTV Group</a>
+          </div>
+        </div>
+
+        <div class="partner">
+          <div class="partner-logo">
+            <img src="../assets/images/logo-indra.png" alt="Indra logo">
+          </div>
+          <div class="partner-text">
+            <h3>Indra</h3>
+            <p class="partner-role">Traffic management</p>
+            <p>
+              Indra is a Spanish technology company with systems to manage roads, tunnels and city traffic
+              from a control room.
+            </p>
+            <p>
+              <b>On Link Street:</b>
+              we prepare the plan before the works, and it helps the council to carry it out.
+            </p>
+            <p>
+              <b>Without it:</b>
+              our work would end in a report, and nobody would check if we were right.
+            </p>
+            <a class="partner-link" href="https://mobility.indragroup.com/en">Visit Indra</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <h2>Do you work in urban mobility?</h2>
+        <p>Tell us what your company does and how we could work together.</p>
+        <p class="more">
+          <a class="button" href="contact.html">Contact us</a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-4">
+          <p class="brand-footer">FlowCity</p>
+          <p>Urban mobility built on maximum flow. Less waiting, better decisions.</p>
+        </div>
+        <div class="col-4">
+          <h2>Product</h2>
+          <ul>
+            <li><a href="product.html">Features</a></li>
+            <li><a href="product.html#plans">Plans and pricing</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col-4">
+          <h2>Company</h2>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="partners.html">Partners</a></li>
+          </ul>
+        </div>
+        <div class="col-4">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="faq.html#legal">Legal notice</a></li>
+            <li><a href="faq.html#legal">Privacy</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">
+        2026 FlowCity. All rights reserved. Fictional company created for an academic project.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../js/partners.js"></script>
+</body>
+</html>
