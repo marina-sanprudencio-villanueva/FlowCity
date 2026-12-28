@@ -1,0 +1,83 @@
+/* FlowCity · partners page */
+
+.partner {
+  display: flex;
+  align-items: center;
+  padding: 30px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.partner:last-child {
+  border-bottom: none;
+}
+
+/* Every logo is centred in a column of the same width */
+.partner-logo {
+  flex: 0 0 160px;
+  margin-right: 40px;
+}
+
+.partner-logo img {
+  display: block;
+  max-width: 100%;
+  max-height: 75px;
+  margin: 0 auto;
+}
+
+.partner-link {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid #0f766e;
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.partner-link:hover {
+  background-color: #0f766e;
+  color: #ffffff;
+}
+
+/* Step-by-step case */
+.case-nav button {
+  margin: 0 6px 10px 0;
+  padding: 8px 14px;
+  background-color: #ffffff;
+  border: 1px solid #0f766e;
+  color: #0f766e;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.case-nav button:hover,
+.case-nav button[aria-pressed="true"] {
+  background-color: #0f766e;
+  color: #ffffff;
+}
+
+.case-step {
+  margin-bottom: 15px;
+  padding: 20px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+}
+
+.case-step p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .partner {
+    display: block;
+  }
+
+  .partner-logo {
+    width: 160px;
+    margin: 0 0 20px;
+  }
+
+  .partner-logo img {
+    margin: 0;
+  }
+}
