@@ -839,17 +839,17 @@ ul {
 }
 
 
-.FAQ {
+.faq {
   border-bottom: 1px solid #e2e8f0;
 }
 
-.FAQ summary {
+.faq summary {
   padding: 14px 0;
   font-weight: bold;
   cursor: pointer;
 }
 
-.FAQ[open] summary {
+.faq[open] summary {
   color: #0f766e;
 }
 
