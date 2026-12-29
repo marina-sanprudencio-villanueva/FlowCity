@@ -853,6 +853,10 @@ ul {
   color: #0f766e;
 }
 
+.faq + h2 {
+  margin-top: 45px;
+}
+
 button.button {
   border: 0;
   font-family: inherit;
