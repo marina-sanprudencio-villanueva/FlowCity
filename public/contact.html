@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact · FlowCity</title>
+  <meta name="description"
+        content="Ask FlowCity for a demo using your municipality's data.">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../index.html">FlowCity</a>
+      <nav class="site-nav">
+        <ul class="menu">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="product.html">Product</a></li>
+          <li><a href="company.html">Company</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="partners.html">Partners</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-head">
+        <div class="container">
+            <h1>Request a Demo</h1>
+            <p class="lead">Tell us which municipality you manage and we'll get in touch.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+           <div class="row">
+            <div class="col-2">
+                <h2>Write to us</h2>
+                <form action="mailto:Contact@FlowCity.com" method="post" enctype="text/plain">
+
+                    <div class="field">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="municipality">Municipality</label>
+                        <input type="text" id="municipality" name="municipality" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="topic">What do you need?</label>
+                        <select id="topic" name="topic" required>
+                            <option value="">Select a topic</option>
+                            <option value="demo">Request a demo</option>
+                            <option value="partnership">Partnership inquiry</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+
+                    
+
+                    <div class="field field-check">
+                      <input type="checkbox" id="consent" name="consent" required>
+                        <label for="consent">I have read the <a href="faq.html#privacy">privacy policy</a> and agree to FlowCity using these details to answer me.</label>
+                    </div>
+
+                    <button class="button button-dark" type="submit">send by email</button>
+                </form>
+                <p class="note">This button opens your email program. Nothing is sent until you send that email.</p>
+            </div>
+
+            <div class="col-2">
+                <h2>What happens next</h2>
+                <ol>
+                    <li>We read your message and ask for the traffic counts of one district.</li>
+                    <li>We build the model of those streets.</li>
+                    <li>We show you the diagnosis in a 20-minute demo.</li>
+                </ol>
+
+                <h3>Prefer email?</h3>
+                <p><a href="mailto:contact@FlowCity.com">contact@FlowCity.com</a></p>
+
+                <h3>Quick answers</h3>
+                <p>Find answers about data and results in the <a href="faq.html">FAQ</a>.</p>
+           </div>
+        </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-4">
+          <p class="brand-footer">FlowCity</p>
+          <p>Urban mobility built on maximum flow. Less waiting, better decisions.</p>
+        </div>
+        <div class="col-4">
+          <h2>Product</h2>
+          <ul>
+            <li><a href="product.html">Features</a></li>
+            <li><a href="product.html#plans">Plans and pricing</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col-4">
+          <h2>Company</h2>
+          <ul>
+            <li><a href="company.html">About us</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="partners.html">Partners</a></li>
+          </ul>
+        </div>
+        <div class="col-4">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="faq.html#legal">Legal notice</a></li>
+            <li><a href="faq.html#privacy">Privacy</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">
+        2026 FlowCity. All rights reserved. Fictional company created for an academic project.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

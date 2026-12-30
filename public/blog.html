@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog · FlowCity</title>
+  <meta name="description" content="FlowCity notes on urban mobility and traffic planning.">
+  <link rel="stylesheet" href="../css/styles.css">
+
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../index.html">FlowCity</a>
+      <nav class="site-nav">
+        <ul class="menu">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="product.html">Product</a></li>
+          <li><a href="company.html">Company</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="blog.html" aria-current="page">Blog</a></li>
+          <li><a href="partners.html">Partners</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1>Blog</h1>
+        <p class="lead">What five streets taught us about roadworks, bus lanes, and planning a traffic pilot.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Blog posts">
+      <div class="container">
+        <nav aria-labelledby="post-index">
+          <h2 id="post-index">On this page</h2>
+          <ul>
+            <li><a href="#planning-roadworks">Closing Link Street</a></li>
+            <li><a href="#making-room-for-buses">A bus lane on River Street</a></li>
+            <li><a href="#building-the-map">From traffic counts to a street map</a></li>
+            <li><a href="#first-pilot">What to test in one district</a></li>
+            <li><a href="#class-project">How FlowCity started</a></li>
+          </ul>
+        </nav>
+
+        <article class="card" id="planning-roadworks">
+          <h2>Closing Link Street for roadworks</h2>
+          <p>
+            The pipes under Link Street in our example need replacing. A council planning the work
+            has a practical question: can the surrounding streets take the extra traffic?
+          </p>
+          <p>
+            In our fictional five-street network, Station Street is already at capacity. When we
+            remove Link Street, the network's maximum flow falls from 1,300 to 1,100 vehicles per
+            hour. Reversing Link Street gives the same result in this example, so it would be worth
+            looking at the timing of the closure before proposing a new one-way route.
+          </p>
+          <p>
+            The traffic model gives the council a place to start. To see how long queues might get,
+            a planner could check counts for the proposed work hours and run a more detailed
+            simulation at the affected junction.
+          </p>
+          <p class="more"><a href="product.html#how-it-works">See the five-street example</a></p>
+        </article>
+
+        <article class="card" id="making-room-for-buses">
+          <h2>A bus lane on River Street</h2>
+          <p>
+            In the same example, adding a bus lane on River Street reduces that street's
+            capacity from 900 to 700 vehicles per hour. The network can still carry
+            1,300 vehicles per hour because River Street has spare capacity in the model.
+          </p>
+          <p>
+            We'd put River Street on the shortlist and check it at rush hour. Are buses held up
+            at the signals? Would turning traffic block the lane? The flow calculation points to
+            a street worth looking at. Those local checks help decide whether the lane would
+            actually improve the bus journey.
+          </p>
+          <p class="more"><a href="product.html#use-cases">Explore more planning scenarios</a></p>
+        </article>
+
+        <article class="card" id="building-the-map">
+          <h2>From traffic counts to a street map</h2>
+          <p>
+            To model a district, we need to know which streets connect, which direction traffic
+            can travel, and how much each street can carry. A road count tells us how many vehicles
+            passed during the observation period. We also need details such as lanes and signal
+            timings to estimate how many the street can handle.
+          </p>
+          <p>
+            Our Partners page shows where five companies' tools could fit into the Link Street
+            example. Yunex Traffic covers counting at junctions, Cisco covers transferring the data,
+            and Esri helps map the network. PTV Group's simulation tools could help study the
+            affected junction in more detail. Indra's traffic management systems could help a
+            control room compare the model with what happens during the works.
+          </p>
+          <p class="more"><a href="partners.html">Follow the Link Street example step by step</a></p>
+        </article>
+
+        <article class="card" id="first-pilot">
+          <h2>What we'd test in one district</h2>
+          <p>
+            We'd start with one decision that a council needs to make. Say there's a planned
+            closure near a bus route. First we'd map the streets and record the traffic during
+            the hours the works are likely to affect. Then we'd compare the existing layout with
+            the closure and two possible traffic arrangements.
+          </p>
+          <p>
+            That's the scope of FlowCity's Pilot plan: one district, three scenarios, and one final
+            report. The report could show the change in maximum flow, which streets limit it,
+            and which junctions need an on-site check before anyone changes the road layout.
+          </p>
+          <p class="more">
+            <a href="product.html#plans">See what's in the Pilot plan</a> ·
+            <a href="contact.html">Request a demo</a>
+          </p>
+        </article>
+
+        <article class="card" id="class-project">
+          <h2>How FlowCity started</h2>
+          <p>
+            FlowCity grew out of our first Fundamentals of Computer Engineering project, where
+            we looked at how graph theory applies to traffic. We treated intersections as points
+            in a network and streets as connections with limits. That let us use Ford–Fulkerson
+            to calculate how much traffic could get from one end of the network to the other.
+          </p>
+          <p>
+            For the website, we kept coming back to the same five streets. They let us show the
+            calculation on the Product page, follow a road closure on the Partners page, and
+            explain what a council would get from a report. You can read the example from
+            whichever part interests you and still recognise the streets.
+          </p>
+          <p class="more">
+            <a href="company.html#story">Read the project story</a> ·
+            <a href="team.html">Meet the team</a>
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-4">
+          <p class="brand-footer">FlowCity</p>
+          <p>Urban mobility built on maximum flow. Less waiting, better decisions.</p>
+        </div>
+        <div class="col-4">
+          <h2>Product</h2>
+          <ul>
+            <li><a href="product.html">Features</a></li>
+            <li><a href="product.html#plans">Plans and pricing</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col-4">
+          <h2>Company</h2>
+          <ul>
+            <li><a href="company.html">About us</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="partners.html">Partners</a></li>
+          </ul>
+        </div>
+        <div class="col-4">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="faq.html#legal">Legal notice</a></li>
+            <li><a href="faq.html#privacy">Privacy</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">
+        2026 FlowCity. All rights reserved. Fictional company created for an academic project.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
